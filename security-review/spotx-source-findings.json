@@ -1,0 +1,317 @@
+{
+  "scanned_source_files": 55,
+  "unscanned_other_files": 0,
+  "review_complete_for_supported_text": true,
+  "indicator_groups": 24,
+  "high_indicator_groups": 11,
+  "matching_lines_by_rule": 105,
+  "findings": [
+    {
+      "file": ".github/workflows/check_spotx.yml",
+      "rule": "DATA-001",
+      "severity": "review",
+      "description": "External telemetry or hosted endpoint reference; inspect consent and payload.",
+      "line_count": 1,
+      "lines": [
+        97
+      ]
+    },
+    {
+      "file": ".github/workflows/check_spotx.yml",
+      "rule": "NET-001",
+      "severity": "review",
+      "description": "Network request/download API; inspect trust and payload.",
+      "line_count": 4,
+      "lines": [
+        32,
+        109,
+        121,
+        135
+      ]
+    },
+    {
+      "file": ".github/workflows/check_spotx.yml",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 2,
+      "lines": [
+        31,
+        119
+      ]
+    },
+    {
+      "file": "Install_New_theme.bat",
+      "rule": "EXEC-001",
+      "severity": "high",
+      "description": "Dynamic evaluation of text as executable code.",
+      "line_count": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "file": "Install_New_theme.bat",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "file": "Install_Old_theme.bat",
+      "rule": "EXEC-001",
+      "severity": "high",
+      "description": "Dynamic evaluation of text as executable code.",
+      "line_count": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "file": "Install_Old_theme.bat",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "file": "js-helper/checkVersion.js",
+      "rule": "AUTH-001",
+      "severity": "high",
+      "description": "Authentication/session data reference; inspect access and destination.",
+      "line_count": 11,
+      "lines": [
+        43,
+        568,
+        902,
+        904,
+        905,
+        910,
+        911,
+        931,
+        946,
+        948,
+        950
+      ]
+    },
+    {
+      "file": "js-helper/checkVersion.js",
+      "rule": "AUTH-002",
+      "severity": "high",
+      "description": "Possible interception or wrapping of request APIs.",
+      "line_count": 2,
+      "lines": [
+        924,
+        943
+      ]
+    },
+    {
+      "file": "js-helper/checkVersion.js",
+      "rule": "DATA-001",
+      "severity": "review",
+      "description": "External telemetry or hosted endpoint reference; inspect consent and payload.",
+      "line_count": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "file": "js-helper/checkVersion.js",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 1,
+      "lines": [
+        57
+      ]
+    },
+    {
+      "file": "js-helper/goofyHistory.js",
+      "rule": "NET-001",
+      "severity": "review",
+      "description": "Network request/download API; inspect trust and payload.",
+      "line_count": 1,
+      "lines": [
+        48
+      ]
+    },
+    {
+      "file": "js-helper/sectionBlock.js",
+      "rule": "AUTH-002",
+      "severity": "high",
+      "description": "Possible interception or wrapping of request APIs.",
+      "line_count": 1,
+      "lines": [
+        316
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "AV-001",
+      "severity": "high",
+      "description": "Possible change to endpoint-security exclusions or preferences.",
+      "line_count": 12,
+      "lines": [
+        1850,
+        1851,
+        1856,
+        1859,
+        1865,
+        1866,
+        1898,
+        1899,
+        1902,
+        1903,
+        1907,
+        1908
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "DATA-001",
+      "severity": "review",
+      "description": "External telemetry or hosted endpoint reference; inspect consent and payload.",
+      "line_count": 2,
+      "lines": [
+        814,
+        815
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "EXEC-001",
+      "severity": "high",
+      "description": "Dynamic evaluation of text as executable code.",
+      "line_count": 1,
+      "lines": [
+        623
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "INTEGRITY-001",
+      "severity": "high",
+      "description": "Signature-removal or integrity-check modification indicator.",
+      "line_count": 3,
+      "lines": [
+        5157,
+        6014,
+        6019
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "LOGIN-001",
+      "severity": "high",
+      "description": "Replacement login archive reference; review against the vendor release.",
+      "line_count": 4,
+      "lines": [
+        5284,
+        5285,
+        5290,
+        6035
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "NET-001",
+      "severity": "review",
+      "description": "Network request/download API; inspect trust and payload.",
+      "line_count": 46,
+      "lines": [
+        16,
+        739,
+        919,
+        1101,
+        1117,
+        1119,
+        1122,
+        1124,
+        1125,
+        1131,
+        1134,
+        1207,
+        1233,
+        1316,
+        1318,
+        1335,
+        1375,
+        1390,
+        1397,
+        1459,
+        1461,
+        1466,
+        1473,
+        1482,
+        1501,
+        1536,
+        1541,
+        1545,
+        1550,
+        1555
+      ]
+    },
+    {
+      "file": "run.ps1",
+      "rule": "PROCESS-001",
+      "severity": "review",
+      "description": "Process launch reference; inspect provenance of launched program.",
+      "line_count": 5,
+      "lines": [
+        1031,
+        1942,
+        5392,
+        5617,
+        6076
+      ]
+    },
+    {
+      "file": "scripts/Install_Auto.bat",
+      "rule": "EXEC-001",
+      "severity": "high",
+      "description": "Dynamic evaluation of text as executable code.",
+      "line_count": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "file": "scripts/Install_Auto.bat",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "file": "scripts/Install_Prem.bat",
+      "rule": "EXEC-001",
+      "severity": "high",
+      "description": "Dynamic evaluation of text as executable code.",
+      "line_count": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "file": "scripts/Install_Prem.bat",
+      "rule": "SUPPLY-001",
+      "severity": "review",
+      "description": "Mutable GitHub branch or tag download; compare against a fixed revision.",
+      "line_count": 1,
+      "lines": [
+        6
+      ]
+    }
+  ],
+  "coverage_issues": [],
+  "limitation": "Pattern-based static review only. No verdict of safety or maliciousness."
+}
