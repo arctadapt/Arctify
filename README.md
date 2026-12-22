@@ -1,23 +1,36 @@
 # Arctify
 
-Arctify merupakan turunan SpotX (c) amd64fox, dengan lisensi MIT asli di [LICENSE](LICENSE). Repositori ini berisi patch pengurangan risiko dan alat pemeriksaan keamanan statis, bukan installer Spotify.
+Analisis keamanan statis terhadap [SpotX](https://github.com/SpotX-Official/SpotX), berisi scanner indikator risiko, hasil audit, dan patch pengurangan risiko.
 
-## Isi repositori
+> Ini **bukan installer**. Tidak diuji runtime dan tidak dijamin aman.
 
-| File | Fungsi |
-|---|---|
-| [security-review/README.md](security-review/README.md) | Catatan keamanan patch |
-| [security-review/README-scanner.md](security-review/README-scanner.md) | Dokumentasi pemeriksaan sumber |
-| [security-review/scan.py](security-review/scan.py) | Scanner indikator keamanan statis (read-only) |
-| [security-review/tests/test_scan.py](security-review/tests/test_scan.py) | Pengujian scanner |
-| [security-review/spotx-source-findings.json](security-review/spotx-source-findings.json) | Hasil audit snapshot SpotX yang diperiksa |
-| [security-review/Arctify-remove-legacy-login.patch](security-review/Arctify-remove-legacy-login.patch) | Penghapusan mekanisme penggantian login lama |
-| [security-review/Arctify-v2-remove-unused-login.patch](security-review/Arctify-v2-remove-unused-login.patch) | Penghapusan bundle login yang tidak terpakai |
+## Struktur
 
-## Status
+```text
+scanner/   scan.py, scanner statis (read-only)
+tests/     unit test scanner
+reports/   hasil audit snapshot SpotX (JSON)
+patches/   dokumentasi perubahan, sumber yang dipatch tidak disertakan
+docs/      dokumentasi scanner dan catatan keamanan
+```
 
-- 10/10 pengujian scanner lulus pada 22 Desember 2026; pengujian ini bukan pengujian Spotify atau installer.
-- Audit menggunakan analisis statis terhadap snapshot tertentu; hasilnya tidak memastikan keamanan perangkat, akun, atau versi lain.
-- **Bukan installer siap pakai, belum diuji runtime, dan tidak dijamin aman.**
+## Menjalankan
 
-Sumber asli: [SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX).
+Butuh Python 3.10+. Jalankan dari root repo:
+
+```bash
+python scanner/scan.py PATH_FOLDER_ATAU_ZIP
+python -m unittest discover -s tests -v
+```
+
+Exit code: `0` tidak ada indikator, `1` ada indikator, `2` pemeriksaan tidak lengkap. Indikator bukan bukti malware dan perlu ditinjau manual.
+
+## Dokumentasi
+
+- [Cara kerja dan cakupan scanner](docs/scanner.md)
+- [Catatan keamanan patch](docs/catatan-keamanan.md)
+- [Hasil audit](reports/spotx-source-findings.json)
+
+## Lisensi
+
+Turunan SpotX (c) amd64fox, lisensi MIT. Lihat [LICENSE](LICENSE).

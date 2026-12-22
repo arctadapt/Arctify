@@ -8,7 +8,7 @@ import tempfile
 import unittest
 import zipfile
 
-MOD = Path(__file__).resolve().parents[1] / "scan.py"
+MOD = Path(__file__).resolve().parents[1] / "scanner" / "scan.py"
 spec = importlib.util.spec_from_file_location("audit_scan", MOD)
 scan = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = scan
