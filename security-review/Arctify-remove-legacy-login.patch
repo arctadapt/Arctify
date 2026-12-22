@@ -1,0 +1,44 @@
+--- a/run.ps1
++++ b/run.ps1
+@@ -5073,5 +5073,4 @@
+         LyricsRules = $null
+         LyricsColors = $null
+-        Login = $null
+     }
+ 
+@@ -5103,24 +5102,4 @@
+         $resources.LyricsRules = $null
+         $resources.LyricsColors = $null
+-    }
+-
+-    if ($TargetVersion -ge [version]'1.1.87.612' -and $TargetVersion -le [version]'1.2.5.1006') {
+-        $loginPath = Join-Path $DownloadFolder 'login.spa'
+-        $null = Get -Url (Get-Link -e '/res/login.spa') -OutputPath $loginPath
+-        Add-Type -AssemblyName System.IO.Compression.FileSystem
+-        $archive = $null
+-        try {
+-            $archive = [IO.Compression.ZipFile]::OpenRead($loginPath)
+-            if ($archive.Entries.Count -eq 0) { throw 'Downloaded login.spa is empty' }
+-            foreach ($entry in $archive.Entries) {
+-                $stream = $entry.Open()
+-                try { $stream.CopyTo([IO.Stream]::Null) }
+-                finally { $stream.Dispose() }
+-            }
+-        }
+-        finally {
+-            if ($null -ne $archive) { $archive.Dispose() }
+-        }
+-        $resources.Login = [IO.File]::ReadAllBytes($loginPath)
+     }
+ 
+@@ -5855,10 +5834,4 @@
+     }
+ 
+-    # fix login for old versions
+-    if ([version]$offline -ge [version]"1.1.87.612" -and [version]$offline -le [version]"1.2.5.1006") {
+-        $login_spa = Join-Path (Join-Path $spotifyDirectory 'Apps') 'login.spa'
+-        [IO.File]::WriteAllBytes($login_spa, $resources.Login)
+-    }
+-
+     # Disable Startup client
+     if ($DisableStartup) {

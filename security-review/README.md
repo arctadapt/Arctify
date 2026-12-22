@@ -1,0 +1,10 @@
+# Arctify — catatan keamanan versi PowerShell
+
+Folder ini memuat perubahan defensif terhadap arsip Arctify yang diperiksa secara statis pada 22 Desember 2026. Ini bukan distribusi installer atau rilis yang siap dijalankan.
+
+- `Arctify-remove-legacy-login.patch`: menghapus 27 baris terkait penggantian bundle autentikasi lama dari versi pertama.
+- `Arctify-v2-remove-unused-login.patch`: menghapus bundle lama yang tidak lagi dirujuk oleh versi kedua. Patch tidak berisi isi biner bundle tersebut.
+
+Kedua perubahan telah diuji penerapannya terhadap salinan sumber yang sesuai, tanpa menjalankan installer. File login milik instalasi Spotify resmi tidak boleh dihapus.
+
+Arsip versi kedua masih memuat mekanisme modifikasi tanda tangan digital. Tanda tangan asli penerbit tidak tetap valid setelah biner yang ditandatangani diubah; mempertahankan verifikasi integritas dan memakai biner resmi merupakan pilihan yang lebih tepercaya. Tidak ada klaim bahwa versi PowerShell aman atau kompatibel. Proyek Rust yang sudah ada tetap tidak berubah.
