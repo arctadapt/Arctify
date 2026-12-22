@@ -29,3 +29,14 @@ Laporan JSON memuat ID aturan dan lokasi baris, tanpa isi baris maupun kredensia
 | P1 | Berhenti dengan aman bila asal file tidak bisa diverifikasi |
 
 Memenuhi sebagian syarat tidak berarti aman dipasang.
+
+## Menjalankan
+
+Butuh Python 3.10+, dari root repo:
+
+```bash
+python scanner/scan.py PATH_FOLDER_ATAU_ZIP
+python -m unittest discover -s tests -v
+```
+
+Exit code: `0` tidak ada indikator, `1` ada indikator, `2` pemeriksaan tidak lengkap.
