@@ -7,4 +7,4 @@ Folder ini memuat perubahan defensif terhadap arsip Arctify yang diperiksa secar
 
 Kedua perubahan telah diuji penerapannya terhadap salinan sumber yang sesuai, tanpa menjalankan installer. File login milik instalasi Spotify resmi tidak boleh dihapus.
 
-Arsip versi kedua masih memuat mekanisme modifikasi tanda tangan digital. Tanda tangan asli penerbit tidak tetap valid setelah biner yang ditandatangani diubah; mempertahankan verifikasi integritas dan memakai biner resmi merupakan pilihan yang lebih tepercaya. Tidak ada klaim bahwa versi PowerShell aman atau kompatibel. Proyek Rust yang sudah ada tetap tidak berubah.
+Arsip versi kedua masih memuat mekanisme modifikasi tanda tangan digital. Tanda tangan asli penerbit tidak tetap valid setelah biner yang ditandatangani diubah; mempertahankan verifikasi integritas dan memakai biner resmi merupakan pilihan yang lebih tepercaya. Tidak ada klaim bahwa versi PowerShell aman atau kompatibel. Proyek Rust terdahulu dipindahkan keluar dari versi terkini melalui commit pembersihan; riwayatnya tetap tersedia di Git.
