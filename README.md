@@ -13,22 +13,41 @@ Spotify desktop (Windows) tanpa iklan. Arctify adalah modifikasi [SpotX](https:/
 
 - Arctify **tetap memodifikasi Spotify** dan menghapus tanda tangan digitalnya. Ini tidak dijamin aman.
 - Memblokir iklan melanggar ketentuan Spotify, jadi akunmu bisa ditindak.
-- Ditargetkan untuk Spotify **1.3.14**. Versi lain bisa gagal atau error.
+
+## Syarat
+
+- Windows 10 atau 11.
+- Spotify desktop dari [spotify.com](https://www.spotify.com/download/), **bukan** versi Microsoft Store.
+- Versi Spotify **1.3.14 atau lebih lama**. Cek di Spotify: Settings → About.
 
 ## Cara install
 
-1. Pasang Spotify dari [spotify.com](https://www.spotify.com/download/) (bukan Microsoft Store), buka sekali, lalu tutup.
-2. Di halaman repo ini, klik **Code → Download ZIP**, lalu ekstrak.
-3. Buka folder `app`, klik dua kali `Arctify.bat`. Tidak perlu "Run as administrator".
-4. Jawab pertanyaan yang muncul. Kalau ditawari pasang ulang atau upgrade Spotify, pertahankan versi yang terpasang.
+Tidak perlu mengetik perintah apa pun.
 
-Alternatif lewat PowerShell, dari folder `app`:
+1. Pasang Spotify, buka sekali, login, **cek versinya**, lalu tutup.
+2. Di halaman repo ini klik **Code → Download ZIP**.
+3. Klik kanan file ZIP → **Extract All**. Jangan jalankan dari dalam ZIP.
+4. Buka folder `app`, klik dua kali `Arctify.bat`. Tidak perlu "Run as administrator". File ini menjalankan `run.ps1` dengan PowerShell.
+5. Jawab pertanyaan `[Y/N]` yang muncul.
+6. Tunggu sampai muncul `installation completed`, lalu buka Spotify.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\run.ps1 -new_theme -block_update_on
-```
+## Kalau Spotify update
 
-Jangan mematikan antivirus kalau ada peringatan.
+Arctify memblokir update otomatis Spotify, tetapi patch-nya hanya dibuat untuk versi tertentu. Kalau kamu memasang Spotify belakangan, versinya bisa sudah lebih baru.
+
+- Kalau versimu lebih baru dari 1.3.14, **jangan jalankan Arctify**. Patch bisa gagal, iklan muncul lagi, atau Spotify tidak mau terbuka.
+- Arctify tidak update otomatis. Tunggu sampai repo ini diperbarui.
+- Memblokir update juga berarti perbaikan keamanan Spotify tidak masuk.
+
+## Masalah umum
+
+| Gejala | Yang dilakukan |
+|---|---|
+| Spotify tidak ditemukan | Pasang versi dari spotify.com, bukan Microsoft Store |
+| Unduhan installer dinonaktifkan | Pertahankan versi yang terpasang saat ditanya |
+| Spotify error atau tidak terbuka | Uninstall, lalu pasang ulang Spotify |
+| Iklan masih muncul | Cek versi Spotify, patch mungkin tidak cocok |
+| Diblokir antivirus | Jangan matikan antivirus atau menambah pengecualian |
 
 ## Cara kembali ke Spotify asli
 
